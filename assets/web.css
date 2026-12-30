@@ -1,0 +1,21 @@
+:root{--goma:#2a2b2e;--tartan:#be3925;--cinta:#f7d129;color-scheme:light dark}
+*{box-sizing:border-box;margin:0}
+body{font:1.0625rem/1.5 -apple-system,system-ui,"Helvetica Neue",sans-serif;background:Canvas;color:CanvasText}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.cartel{font-family:"SF Compact Display","HelveticaNeue-CondensedBlack","Avenir Next Condensed","Arial Narrow",Impact,sans-serif;font-weight:900;font-stretch:condensed;line-height:.9;letter-spacing:-.01em;text-wrap:balance}
+.suelo{background:var(--cinta);color:#000;padding:2rem 1.5rem 2.5rem;position:relative;overflow:hidden}
+.suelo::after{content:"";position:absolute;inset:0 0 0 auto;width:15px;background:repeating-linear-gradient(#000 0 1.5px,transparent 1.5px 80px),repeating-linear-gradient(#000 0 1.5px,transparent 1.5px 8px) right/6px 100% no-repeat}
+.suelo.pista{background:var(--tartan);color:#fff}.suelo.pista::after{display:none}
+.dentro{max-width:44rem;margin:0 auto}
+.suelo a.casa{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;text-decoration:none;min-height:44px}
+.suelo img{width:36px;height:36px;border-radius:8px}
+h1{font-size:clamp(3.6rem,17vw,8rem);margin:1.4rem 0 1rem}
+.suelo p{font-size:1.2rem;font-weight:600;max-width:34rem;padding-right:1rem}
+main{padding:2.5rem 1.5rem 3rem}
+section{padding:0 0 2.4rem}
+h2{font-size:clamp(1.9rem,7vw,2.6rem);margin-bottom:.6rem}
+section p+p{margin-top:.8rem}
+footer{border-top:4px solid CanvasText;padding:1.2rem 1.5rem 3rem}
+footer .dentro{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
+footer a{min-height:44px;display:inline-flex;align-items:center}
