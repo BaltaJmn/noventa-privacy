@@ -10,7 +10,7 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .dentro{max-width:44rem;margin:0 auto}
 .suelo a.casa{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;text-decoration:none;min-height:44px}
 .suelo img{width:36px;height:36px;border-radius:8px}
-h1{font-size:clamp(3.6rem,17vw,8rem);margin:1.4rem 0 1rem}
+h1{font-size:clamp(3.2rem,13vw,6.4rem);margin:1.4rem 0 1rem}
 .suelo p{font-size:1.2rem;font-weight:600;max-width:34rem;padding-right:1rem}
 main{padding:2.5rem 1.5rem 3rem}
 section{padding:0 0 2.4rem}
@@ -19,3 +19,7 @@ section p+p{margin-top:.8rem}
 footer{border-top:4px solid CanvasText;padding:1.2rem 1.5rem 3rem}
 footer .dentro{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
 footer a{min-height:44px;display:inline-flex;align-items:center}
+
+.fotos{display:flex;gap:.8rem;margin-bottom:2.6rem}
+.fotos img{flex:1;min-width:0;width:33%;height:auto;border-radius:14px}
+@media (max-width:30rem){.fotos{overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-1.5rem;padding-inline:1.5rem}.fotos img{flex:0 0 58vw;scroll-snap-align:center}}
